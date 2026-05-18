@@ -1,0 +1,20 @@
+quadrado{
+    border: 2 px blue;
+    background-color: white;
+    width: 200px;
+    height: 20px; 
+    margin: 20px;
+}
+
+body{
+    background-color: black;
+}
+
+h1{
+    color: white;
+}
+
+p{
+    font-size: x-large;
+    color: white;
+}
